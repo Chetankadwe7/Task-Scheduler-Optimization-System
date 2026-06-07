@@ -1,0 +1,138 @@
+# Task Scheduler Optimization System
+
+## Overview
+
+Task Scheduler Optimization System is a Data Structures and Algorithms (DSA) project that schedules tasks based on priority, deadline, execution time, and profit.
+
+The goal is to maximize completed tasks and total profit while minimizing missed deadlines.
+
+---
+
+## Features
+
+- Task input from CSV file
+- Task scheduling using Greedy Algorithm
+- Priority-based task execution
+- Deadline checking
+- Missed task detection
+- Profit calculation
+- Report generation
+- Modular Python code structure
+
+---
+
+## DSA Concepts Used
+
+### Sorting
+Tasks are sorted based on:
+- Higher Priority First
+- Earlier Deadline First
+
+### Greedy Algorithm
+The scheduler always selects the most important task available.
+
+### Time Complexity
+
+Sorting:
+O(n log n)
+
+Task Processing:
+O(n)
+
+Overall:
+O(n log n)
+
+---
+
+## Project Structure
+
+Task-Scheduler-Optimization-System/
+
+├── data/
+
+│   └── tasks.csv
+
+├── src/
+
+│   ├── task.py
+
+│   ├── scheduler.py
+
+│   └── report.py
+
+├── outputs/
+
+│   └── report.txt
+
+├── README.md
+
+├── requirements.txt
+
+└── main.py
+
+---
+
+## Input Format
+
+tasks.csv
+
+```csv
+task_name,priority,deadline,execution_time,profit
+Study DSA,5,4,2,100
+Complete Assignment,4,3,1,80
+Practice Coding,5,5,3,120
+Prepare Presentation,3,6,2,70
+Watch Lecture,2,8,1,40
+```
+
+---
+
+## How to Run
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run project:
+
+```bash
+python main.py
+```
+
+---
+
+## Sample Output
+
+```text
+COMPLETED TASKS
+
+Study DSA
+Practice Coding
+
+MISSED TASKS
+
+Complete Assignment
+Prepare Presentation
+Watch Lecture
+
+TOTAL PROFIT = 220
+```
+
+---
+
+## Future Improvements
+
+- Priority Queue (Heap)
+- Task Dependencies
+- Graph-based Scheduling
+- Topological Sorting
+- CSV Report Export
+- Dashboard Visualization
+
+---
+
+## Author
+
+Chetan Kadwe

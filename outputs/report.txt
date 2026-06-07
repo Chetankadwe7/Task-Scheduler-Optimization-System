@@ -1,0 +1,13 @@
+TASK SCHEDULER REPORT
+==============================
+
+COMPLETED TASKS
+Study DSA
+Practice Coding
+
+MISSED TASKS
+Complete Assignment
+Prepare Presentation
+Watch Lecture
+
+TOTAL PROFIT = 220
